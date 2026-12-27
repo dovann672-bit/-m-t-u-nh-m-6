@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đếm Tàu Nhóm 6</string>
+    <string name="btn_mode_line">Qua vạch</string>
+    <string name="btn_mode_live">Hiện tại</string>
+    <string name="btn_rotate_line">Xoay vạch</string>
+    <string name="btn_pause">Tạm dừng</string>
+    <string name="btn_resume">Tiếp tục</string>
+    <string name="btn_reset">Đặt lại</string>
+    <string name="btn_pick_photo">Ảnh</string>
+    <string name="btn_live_cam">Camera</string>
+    <string name="btn_load_model">Nạp AI</string>
+    <string name="btn_export_csv">Xuất CSV</string>
+    <string name="btn_manual_tap_off">Chạm: TẮT</string>
+    <string name="btn_manual_tap_on">Chạm: BẬT</string>
+    <string name="camera_permission_needed">Cần quyền Camera để nhận diện tàu trực tiếp.</string>
+</resources>
